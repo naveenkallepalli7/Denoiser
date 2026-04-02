@@ -1,0 +1,35 @@
+  0%|          | 0/8732 [00:00<?, ?it/s] 19%|█▊        | 1621/8732 [00:01<00:04, 1505.63it/s] 27%|██▋       | 2339/8732 [00:01<00:03, 2081.18it/s] 31%|███       | 2711/8732 [00:01<00:02, 2254.04it/s]/Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/pitch.py:103: UserWarning: Trying to estimate tuning from empty frequency set.
+  return pitch_tuning(
+ 43%|████▎     | 3733/8732 [00:01<00:01, 3260.23it/s] 48%|████▊     | 4206/8732 [00:01<00:01, 2939.64it/s]/Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/spectrum.py:266: UserWarning: n_fft=1024 is too large for input signal of length=716
+  warnings.warn(
+/Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/spectrum.py:266: UserWarning: n_fft=1024 is too large for input signal of length=358
+  warnings.warn(
+ 55%|█████▌    | 4805/8732 [00:01<00:01, 3390.97it/s] 64%|██████▍   | 5577/8732 [00:01<00:00, 3942.56it/s] 69%|██████▉   | 6052/8732 [00:03<00:02, 1106.39it/s]/Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/spectrum.py:266: UserWarning: n_fft=1024 is too large for input signal of length=708
+  warnings.warn(
+/Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/spectrum.py:266: UserWarning: n_fft=1024 is too large for input signal of length=354
+  warnings.warn(
+ 73%|███████▎  | 6386/8732 [00:04<00:02, 911.20it/s] /Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/spectrum.py:266: UserWarning: n_fft=1024 is too large for input signal of length=690
+  warnings.warn(
+/Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/spectrum.py:266: UserWarning: n_fft=1024 is too large for input signal of length=345
+  warnings.warn(
+/Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/spectrum.py:266: UserWarning: n_fft=1024 is too large for input signal of length=978
+  warnings.warn(
+/Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/spectrum.py:266: UserWarning: n_fft=1024 is too large for input signal of length=489
+  warnings.warn(
+/Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/spectrum.py:266: UserWarning: n_fft=1024 is too large for input signal of length=908
+  warnings.warn(
+/Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/spectrum.py:266: UserWarning: n_fft=1024 is too large for input signal of length=454
+  warnings.warn(
+/Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/spectrum.py:266: UserWarning: n_fft=1024 is too large for input signal of length=516
+  warnings.warn(
+/Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/spectrum.py:266: UserWarning: n_fft=1024 is too large for input signal of length=520
+  warnings.warn(
+/Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/spectrum.py:266: UserWarning: n_fft=1024 is too large for input signal of length=931
+  warnings.warn(
+/Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/spectrum.py:266: UserWarning: n_fft=1024 is too large for input signal of length=466
+  warnings.warn(
+ 76%|███████▌  | 6632/8732 [00:05<00:04, 484.04it/s] 88%|████████▊ | 7661/8732 [00:05<00:01, 903.99it/s] 91%|█████████▏| 7981/8732 [00:05<00:00, 1031.81it/s]/Users/ashish/Library/Python/3.9/lib/python/site-packages/librosa/core/spectrum.py:266: UserWarning: n_fft=1024 is too large for input signal of length=792
+  warnings.warn(
+ 96%|█████████▌| 8399/8732 [00:06<00:00, 1202.21it/s]100%|██████████| 8732/8732 [00:06<00:00, 1401.51it/s]
+Length of Data:  54
+(54, 40, 5) (0,) (54,) (0,)
